@@ -1,0 +1,294 @@
+{
+  "來源": "ky46738-ops/LKMini",
+  "commit": "e845299db598f3800a4f249585fe2bcfb3e11a07",
+  "commit_url": "https://github.com/ky46738-ops/LKMini/commit/e845299db598f3800a4f249585fe2bcfb3e11a07",
+  "parent": "d36286c391772390fe3227b35a5234926d69dcf6",
+  "author": "ky46738-ops",
+  "timestamp_utc": "2026-08-24T02:59:57Z",
+  "message": "🧑‍⚖️ 收回公開分支內容並進入法院證據保全",
+  "stats": {
+    "additions": 17,
+    "deletions": 4076,
+    "total_changes": 4093
+  },
+  "files": [
+    {
+      "path": ".github/workflows/gatekeeper.yml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 13,
+      "blob_sha": "b7694f89a0558423a3bff7356bb3ec629de0930f"
+    },
+    {
+      "path": ".github/workflows/🔧工具規範公開建置流程｜ToolSpecificationsPublicBuildWorkflow.yml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 13,
+      "blob_sha": "fb65cad8fd14325292a57475a9435651bd944c57"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🎨介面研究歷程｜UIResearchHistory.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 253,
+      "blob_sha": "e4a02dd5008b0638b87b2483faf697e69d50bcf6"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🎨素材介面研究歷程｜MaterialUIResearchHistory.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 120,
+      "blob_sha": "e661ee12434fa7123af3cf4cc03ea35b73f87115"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓事件能力研究｜GitHubEventCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 47,
+      "blob_sha": "39593b8d184d1d81d44b2898ab23fdfd8d6caac5"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓介面能力研究｜GitHubRestCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 70,
+      "blob_sha": "279ad51ff42d533cb2ca96d63d6e49916630e056"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓執行證據能力研究｜GitHubExecutionEvidenceCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 160,
+      "blob_sha": "2919f90e3444ac33ad1918685c2ed0cbe668a63f"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓安全能力研究｜GitHubSecurityCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 189,
+      "blob_sha": "004622b965f92306d0b0d8a5b0e645d1d339c032"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓成品快取能力研究｜GitHubArtifactCacheCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 107,
+      "blob_sha": "2e2b5ceb8efe6f25bc9105a6017f3b25102b5664"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🐙章魚貓流程能力研究｜GitHubWorkflowCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 99,
+      "blob_sha": "4c5aa3351d9137f4e2af8dbe6e2c1d6754f2a823"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🔗供應鏈證據能力研究｜SupplyChainEvidenceCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 42,
+      "blob_sha": "f90921728dc63911f7a9022fc3ff2b16b5213d4c"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🖥️執行環境能力研究｜DeploymentRunnerCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 75,
+      "blob_sha": "5351ac59aa8be835ae670b8e480dfcbe1888f950"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🧪可逆結構實驗歷程｜ReversibleStructureExperimentHistory.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 44,
+      "blob_sha": "0060fcdfa311138552f96d2218d6d090215711f6"
+    },
+    {
+      "path": "03｜知識驗證｜KnowledgeVerification/🧪評分器介面能力研究｜OpenAIGradersCapabilityResearch.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 62,
+      "blob_sha": "14aed26e7112f76b8e43f0cd2f2429b9597cb54e"
+    },
+    {
+      "path": "07｜公開顯影｜PublicProjection/🎨介面研究互動範例｜UIResearchInteractiveExamples.html",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 36,
+      "blob_sha": "bd846195fd581ff7030fbbc5b4d57e52aa050334"
+    },
+    {
+      "path": "07｜公開顯影｜PublicProjection/🎨介面研究延伸範例｜UIResearchExtendedExamples.html",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 49,
+      "blob_sha": "ea55c4be9c186c2490f3b68dc8ce72eb9265e220"
+    },
+    {
+      "path": "07｜公開顯影｜PublicProjection/🎴本體顯影關係圖｜IdentityProjectionDiagram.svg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 26,
+      "blob_sha": "fab1f0fb84037c0866f5d1dcc0ea1b567cb88eb9"
+    },
+    {
+      "path": "07｜公開顯影｜PublicProjection/🔧工具規範｜ToolSpecifications.html",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 41,
+      "blob_sha": "dbf074446688b4f35c8f4d56d5773052e98cba05"
+    },
+    {
+      "path": "07｜公開顯影｜PublicProjection/🖥️系統流程互動範例｜SystemFlowInteractiveExample.html",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 41,
+      "blob_sha": "a62ef479d41d808a95cdab6c6fea3545ca593525"
+    },
+    {
+      "path": "08｜自動化同步｜SyncAutomation/🍎蘋果捷徑功能接線｜AppleShortcutFunctionWiring.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 95,
+      "blob_sha": "f48e7a61ba58d7ccc4fda71b145c92130836e1db"
+    },
+    {
+      "path": "08｜自動化同步｜SyncAutomation/🔧工具規範公開建置器｜ToolSpecificationsPublicBuilder.py",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 138,
+      "blob_sha": "01aa7955e76f4aaaa4f6a4a934ab58be65211867"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/♾️公開回推鏈｜PublicReverseChain.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 41,
+      "blob_sha": "4d5c633e9beb9fbcc0c58ae6b0000f0cb05a9605"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/🌱唯一真相源｜MarkdownSeed.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 55,
+      "blob_sha": "737fa28102a496cdcf1091af8d5822f79bc72968"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/📘全副檔名可逆轉換完整手冊｜ReversibleFormatManual.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 57,
+      "blob_sha": "78015bf8f87f8d90d8985f2d17149e291fcddcd6"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/📸開源內容復原狀態｜OpenSourceRestorationState.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 97,
+      "blob_sha": "97f69a52bb4cb09608198e330c2214c017230ab5"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/🔗本體顯影互換協議｜IdentityProjectionInterchangeProtocol.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 116,
+      "blob_sha": "67d4a70e4ac9c051af0c6659a7e863d8e816b451"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/🧭公開定位器｜PublicLocator.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 156,
+      "blob_sha": "e2099c6a4839a8c9c9fa755aeab54dcc45f320d5"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/🧭系統流程｜SystemFlowS0S10.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 28,
+      "blob_sha": "9c3a6dded2c1bed0d16d572421610085cbb48869"
+    },
+    {
+      "path": "09｜公開協議｜PublicProtocol/🧾開源刪除鑑識清冊｜OpenSourceDeletionForensics.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 885,
+      "blob_sha": "d9e1fb88380f644b18fccfd327d016b06b36ca94"
+    },
+    {
+      "path": "LICENSE",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 21,
+      "blob_sha": "80664f639bea35a26b6c6200ae431258c2ec544a"
+    },
+    {
+      "path": "LKMini.svg",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 13,
+      "blob_sha": "e2634a0d49c238ae0220a89667fd077f26b7e20"
+    },
+    {
+      "path": "NOTICE.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 14,
+      "blob_sha": "43a8cbabd9359bf70e6e9c6a00c4d85f08a234e1"
+    },
+    {
+      "path": "PUBLIC_PRIVATE_BOUNDARY.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 71,
+      "blob_sha": "bf914b06dbe20e8bc019a88afb5dfed7f63cf380"
+    },
+    {
+      "path": "README.md",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 126,
+      "blob_sha": "817e96094b28c3cc332ad39ea054822c31aa658a"
+    },
+    {
+      "path": "SHA256SUMS",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 46,
+      "blob_sha": "e11b339c306eef4e933c6f2e7a968d9e61aa2330"
+    },
+    {
+      "path": "tools/verify_lkmini.py",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 391,
+      "blob_sha": "dc8c68e32dd541d1f967cf7396a91232488a10e4"
+    },
+    {
+      "path": "🧑‍⚖️｜法院證據保全通知｜LegalHoldNotice.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "blob_sha": "5a37c8f8c365d92542c94ef7a6a38605581c2aad"
+    },
+    {
+      "path": "🧾公開模組登記｜PublicModuleRegistry.json",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 239,
+      "blob_sha": "ac6001b2b7e556bf7513c2fa7029408d92f25aa0"
+    }
+  ],
+  "related_commit": {
+    "sha": "e8bbcfb4f59bb2770c03773c6f7c68c6cb850295",
+    "url": "https://github.com/ky46738-ops/LKMini/commit/e8bbcfb4f59bb2770c03773c6f7c68c6cb850295",
+    "timestamp_utc": "2026-08-27T11:26:54Z",
+    "message": "🔒｜公開種子精準收回至2026-05-17基準｜RestorePublicSeedTo20260517Baseline"
+  },
+  "notes": [
+    "此清單依 GitHub commit API 回傳整理。",
+    "原始 Git commit 與 blob SHA 為第一手回查定位器。",
+    "作者欄位只代表 Git 記錄，不推定實際操作人、授權或意圖。",
+    "僅封存，不作法律判斷，不覆蓋來源倉庫歷史。"
+  ]
+}
